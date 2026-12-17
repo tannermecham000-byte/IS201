@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marathon Pace Calculator</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #0c3958;
+    color: white;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+    color: #0c3958;
+    padding: 30px;
+    border-radius: 16px;
+}
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border-radius: 6px;
+    font-size: 16px;
+}
+button {
+    background: #0c3958;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: #17688c;
+}
+#result {
+    background: #eaf5fa;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+a {
+    color: white;
+    margin: 10px;
+}
+</style>
+</head>
+<body>
+
+<a href="index.html">Portfolio</a>
+<a href="scratch.html">Road to Boston</a>
+
+<h1>Marathon Pace Calculator</h1>
+<p>Train smarter. Run stronger.</p>
+
+<div class="container">
+<h2>Calculate Your Running Pace</h2>
+
+<label>Race distance</label>
+<select id="distance">
+    <option value="3.10686">5K</option>
+    <option value="6.21371">10K</option>
+    <option value="13.1094">Half Marathon</option>
+    <option value="26.2188" selected>Marathon</option>
+</select>
+
+<label>Finish time</label>
+<input type="number" id="hours" placeholder="Hours" min="0">
+<input type="number" id="minutes" placeholder="Minutes" min="0" max="59">
+<input type="number" id="seconds" placeholder="Seconds" min="0" max="59">
+
+<button onclick="calculate()">Calculate Pace</button>
+
+<div id="result">Your results will appear here.</div>
+</div>
+
+<script>
+function formatTime(seconds) {
+    seconds = Math.round(seconds);
+    let h = Math.floor(seconds / 3600);
+    let m = Math.floor((seconds % 3600) / 60);
+    let s = seconds % 60;
+    return h + ":" + String(m).padStart(2, "0")
+        + ":" + String(s).padStart(2, "0");
+}
+
+function calculate() {
+    let distance = Number(document.getElementById("distance").value);
+    let h = Number(document.getElementById("hours").value);
+    let m = Number(document.getElementById("minutes").value);
+    let s = Number(document.getElementById("seconds").value);
+    let total = h * 3600 + m * 60 + s;
+
+    if (total <= 0 || h < 0 || m < 0 || m > 59 || s < 0 || s > 59) {
+        document.getElementById("result").innerHTML =
+            "Please enter a valid finish time.";
+        return;
+    }
+
+    let pace = total / distance;
+    let speed = distance / (total / 3600);
+
+    document.getElementById("result").innerHTML =
+        "<h2>Your Results</h2>" +
+        "<strong>Pace per mile:</strong> " + formatTime(pace) +
+        "<br><strong>Pace per km:</strong> " + formatTime(pace / 1.609344) +
+        "<br><strong>Speed:</strong> " + speed.toFixed(2) + " mph" +
+        "<hr><strong>Equivalent times at the same pace</strong>" +
+        "<br>5K: " + formatTime(pace * 3.10686) +
+        "<br>10K: " + formatTime(pace * 6.21371) +
+        "<br>Half Marathon: " + formatTime(pace * 13.1094) +
+        "<br>Marathon: " + formatTime(pace * 26.2188);
+}
+</script>
+
+</body>
+</html>
