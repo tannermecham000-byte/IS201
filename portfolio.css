@@ -1,1 +1,26 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f8fafb;color:#17334b;font:16px/1.7 system-ui,-apple-system,sans-serif}a{color:inherit}nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px max(5%,calc((100% - 1160px)/2));background:#fff}nav div{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;font-size:14px;font-weight:600}.logo{font-size:28px;font-weight:850}.logo span,.hero h1 span,.goal h2 span{color:#64c8e7}.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;background:#073b60;color:white;gap:48px;padding:60px max(5%,calc((100% - 1160px)/2))}.hero img{width:100%;height:510px;object-fit:cover;object-position:center 65%;border-radius:3px}.hero h1{font-size:clamp(54px,8vw,106px);line-height:.98;letter-spacing:-.06em;margin:20px 0}.lead{font-size:23px;font-weight:600}.hero p{max-width:530px}.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:750;color:#167398}.hero .eyebrow,.goal .eyebrow{color:#9de4f7}.button{display:inline-block;background:#e0f5fb;color:#073b60;padding:12px 22px;text-decoration:none;font-weight:700;margin-top:14px;border-radius:3px}main{max-width:1160px;margin:auto;padding:0 24px}section{padding:65px 0;border-bottom:1px solid #dce6eb;scroll-margin-top:20px}h2{font-size:clamp(32px,5vw,52px);line-height:1.12;letter-spacing:-.04em;margin:12px 0 24px}h3{font-size:22px;margin-bottom:8px}h4{font-size:17px;margin:0}.intro{font-size:20px;max-width:850px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}.stats div{background:#e8f4f9;padding:24px}.stats strong{display:block;font-size:34px;color:#075a85}.stats span{font-size:14px}.split,.island{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.split>img{width:100%;height:470px;object-fit:cover;object-position:center 75%}.meta{font-size:14px;color:#526b7e}.photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.photo-pair img{width:100%;height:390px;object-fit:cover;object-position:center 75%}.signature{font-size:24px;color:#08749b;font-style:italic}.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.gallery figure{margin:0;grid-column:span 2}.gallery figure:nth-child(n+4){grid-column:span 3}.gallery img{width:100%;height:280px;object-fit:cover;object-position:center 65%;display:block}.gallery figcaption{font-size:14px;padding:8px 0}.goal{background:#073b60;color:white;padding:48px;margin-top:48px;border:0}.goal p{max-width:740px}.goal .meta{color:#c5e5f1}.resume-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}article{border-left:3px solid #76bed8;padding:10px 18px;margin:18px 0}article p{margin:6px 0}.tags{display:flex;gap:8px;flex-wrap:wrap}.tags span{background:#e4f2f8;padding:6px 12px;font-size:14px}footer{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#e8f4f9;padding:24px max(5%,calc((100% - 1160px)/2));font-size:14px}footer strong{font-size:26px}@media(max-width:740px){nav{align-items:flex-start}nav div{gap:10px 14px;justify-content:flex-end}.hero,.split,.island,.resume-grid{grid-template-columns:1fr;gap:22px}.hero{padding-top:36px;padding-bottom:36px}.hero img{height:400px}.stats{grid-template-columns:1fr}.photo-pair img{height:280px}.gallery figure,.gallery figure:nth-child(n+4){grid-column:span 3}.gallery img{height:210px}.goal{padding:28px}section{padding:40px 0}footer{flex-wrap:wrap}}
+#fiji {
+    background-color: #0c3958;
+    color: white;
+    padding: 50px;
+}
+
+#fiji h2 {
+    color: white;
+}
+
+#fiji p {
+    color: white;
+}
+
+#fiji .eyebrow {
+    color: #8bd0e4;
+}
+
+#fiji .signature {
+    color: #65c5df;
+}
+
+#fiji img {
+    border-radius: 12px;
+}
