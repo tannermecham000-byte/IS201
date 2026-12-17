@@ -4,7 +4,49 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marathon Pace Calculator</title>
-<style>
+body {
+    background: linear-gradient(
+        rgba(5, 25, 55, 0.85),
+        rgba(5, 25, 55, 0.95)
+    ), url('running.jpg') center / cover fixed;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 60px);
+    font-weight: 900;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    color: #ffda24;
+}
+
+.container {
+    border-top: 8px solid #ffda24;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+button {
+    background: #ffda24;
+    color: #08254a;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+button:hover {
+    background: #ffe66d;
+    transform: translateY(-2px);
+}
+
+#result {
+    border-left: 5px solid #ffda24;
+}
+
+a {
+    font-weight: bold;
+}
+    <style>
 body {
     font-family: Arial, sans-serif;
     background: #0c3958;
@@ -57,7 +99,7 @@ a {
 <a href="scratch.html">Road to Boston</a>
 
 <h1>Marathon Pace Calculator</h1>
-<p>Train smarter. Run stronger.</p>
+<p><p>THE ROAD TO BOSTON | EVERY MILE COUNTS.</p>
 
 <div class="container">
 <h2>Calculate Your Running Pace</h2>
@@ -109,7 +151,6 @@ function calculate() {
     document.getElementById("result").innerHTML =
         "<h2>Your Results</h2>" +
         "<strong>Pace per mile:</strong> " + formatTime(pace) +
-        "<br><strong>Pace per km:</strong> " + formatTime(pace / 1.609344) +
         "<br><strong>Speed:</strong> " + speed.toFixed(2) + " mph" +
         "<hr><strong>Equivalent times at the same pace</strong>" +
         "<br>5K: " + formatTime(pace * 3.10686) +
