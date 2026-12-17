@@ -81,5 +81,7 @@ iframe {
 }
 
 #tableau iframe {
-    min-width: 1400px;
+    width: 1400px !important;
+    min-width: 1400px !important;
+    display: block;
 }
