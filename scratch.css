@@ -75,3 +75,11 @@ iframe {
         margin: 0;
     }
 }
+#tableau {
+    max-width: 1400px;
+    overflow-x: auto;
+}
+
+#tableau iframe {
+    min-width: 1400px;
+}
