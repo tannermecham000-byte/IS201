@@ -99,3 +99,6 @@
     height: 100%;
     object-fit: cover;
 }
+.gallery img[src$="wakesurf.jpg"] {
+    object-position: center top !important;
+}
